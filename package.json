@@ -1,0 +1,23 @@
+{
+  "name": "twitch-discord-golive",
+  "version": "1.0.0",
+  "description": "Electron app for Twitch-to-Discord-GoLive automation with audio streaming",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:audio": "electron . --mode=audio --twitch-channel=",
+    "start:video": "electron . --mode=video --twitch-channel=",
+    "stop": "pkill -f 'twitch-discord-golive' || true"
+  },
+  "keywords": ["electron", "twitch", "discord", "streaming", "automation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^28.1.0",
+    "puppeteer-core": "^21.6.1",
+    "discord.js": "^14.14.1",
+    "@discordjs/voice": "^0.16.1",
+    "ffmpeg-static": "^5.2.0",
+    "fluent-ffmpeg": "^2.1.2"
+  }
+}
